@@ -1,1 +1,1 @@
-const TRAVEL_SYNC_STATUS={"attemptedAt":"2026-12-29T23:30:06.020Z","succeededAt":"2026-12-29T23:30:09.099Z","outcome":"success"};
+const TRAVEL_SYNC_STATUS={"attemptedAt":"2026-12-30T23:30:06.080Z","succeededAt":"2026-12-30T23:30:13.905Z","outcome":"success"};
